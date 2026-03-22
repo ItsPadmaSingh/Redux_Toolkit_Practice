@@ -10,7 +10,6 @@ Redux Toolkit is the official, recommended way to write Redux logic. It simplifi
 - Store setup
 - Reducers
 - State management
-- Async logic
 
 ---
 
@@ -20,7 +19,6 @@ Redux Toolkit is the official, recommended way to write Redux logic. It simplifi
 - ✅ Built-in best practices
 - ✅ Easy to understand
 - ✅ Powerful DevTools support
-- ✅ Built-in middleware (Thunk)
 
 ---
 
